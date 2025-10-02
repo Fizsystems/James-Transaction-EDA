@@ -1,0 +1,1664 @@
+2025-10-02 13:49:41 [INFO] Question: What is the average age?
+2025-10-02 13:49:42 [INFO] Running PandasAI with bamboo_llm LLM...
+2025-10-02 13:49:42 [INFO] Prompt ID: 9613e35f-a8fb-4179-a155-5e92a6ac29cf
+2025-10-02 13:49:42 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 13:49:42 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 13:49:42 [INFO] Executing Step 1: CacheLookup
+2025-10-02 13:49:42 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 13:49:43 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 13:49:43 [INFO] Querying without using training data.
+2025-10-02 13:49:44 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 13:49:44 [INFO] Querying without using training docs.
+2025-10-02 13:49:44 [INFO] Using prompt: <dataframe>
+dfs[0]:3x3
+name,age,city
+Alice,25,Lagos
+Charlie,35,Ibadan
+Bob,30,Abuja
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ What is the average age?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 13:49:44 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 13:49:44 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 13:49:44 [ERROR] Pipeline failed on step 3: Request failed: Expecting value: line 1 column 1 (char 0)
+2025-10-02 14:06:39 [INFO] Question: Who has the highest salary?
+2025-10-02 14:06:39 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:06:39 [INFO] Prompt ID: 2098c8f0-e453-47e1-b2c8-e406267e24a9
+2025-10-02 14:06:39 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:06:39 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:06:39 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:06:39 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:06:41 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:06:41 [INFO] Querying without using training data.
+2025-10-02 14:06:42 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:06:42 [INFO] Querying without using training docs.
+2025-10-02 14:06:42 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,28,HR,60000
+Alice,25,Marketing,55000
+Bob,30,Finance,58000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ Who has the highest salary?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:06:42 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:06:43 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-10-02 14:06:43 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PAI-4cc2****************************721d. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-10-02 14:06:43 [INFO] Question: What is the average age of employees?
+2025-10-02 14:06:43 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:06:43 [INFO] Prompt ID: a06ef4f7-5f54-4170-8351-03f2e583ff8b
+2025-10-02 14:06:43 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:06:43 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:06:43 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:06:43 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:06:44 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:06:44 [INFO] Querying without using training data.
+2025-10-02 14:06:45 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:06:45 [INFO] Querying without using training docs.
+2025-10-02 14:06:45 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,28,HR,60000
+Alice,25,Marketing,55000
+Bob,30,Finance,58000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ What is the average age of employees?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:06:45 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:06:45 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-10-02 14:06:45 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PAI-4cc2****************************721d. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-10-02 14:06:46 [INFO] Question: List employees older than 25.
+2025-10-02 14:06:46 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:06:46 [INFO] Prompt ID: 443da3c4-2769-4470-9f77-c03f4493aff3
+2025-10-02 14:06:46 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:06:46 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:06:46 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:06:46 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:06:46 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:06:46 [INFO] Querying without using training data.
+2025-10-02 14:06:47 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:06:47 [INFO] Querying without using training docs.
+2025-10-02 14:06:47 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,28,HR,60000
+Alice,25,Marketing,55000
+Bob,30,Finance,58000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ List employees older than 25.
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:06:47 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:06:48 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-10-02 14:06:48 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PAI-4cc2****************************721d. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-10-02 14:07:47 [INFO] Question: Who has the highest salary?
+2025-10-02 14:07:47 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:07:47 [INFO] Prompt ID: 1a0c4013-da02-49b8-99e6-7bb1eb27e709
+2025-10-02 14:07:47 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:07:47 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:07:47 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:07:47 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:07:48 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:07:48 [INFO] Querying without using training data.
+2025-10-02 14:07:48 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:07:48 [INFO] Querying without using training docs.
+2025-10-02 14:07:48 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+John,30,IT,50000
+Bob,25,Finance,55000
+Alice,28,HR,60000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ Who has the highest salary?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:07:48 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:07:49 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-10-02 14:07:49 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PAI-4cc2****************************721d. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-10-02 14:07:50 [INFO] Question: What is the average age of employees?
+2025-10-02 14:07:50 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:07:50 [INFO] Prompt ID: 2dc38403-1ea9-4124-b55a-105ac87eae9c
+2025-10-02 14:07:50 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:07:50 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:07:50 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:07:50 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:07:51 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:07:51 [INFO] Querying without using training data.
+2025-10-02 14:07:51 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:07:51 [INFO] Querying without using training docs.
+2025-10-02 14:07:51 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+John,30,IT,50000
+Bob,25,Finance,55000
+Alice,28,HR,60000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ What is the average age of employees?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:07:51 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:07:52 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-10-02 14:07:52 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PAI-4cc2****************************721d. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-10-02 14:07:52 [INFO] Question: List employees older than 25.
+2025-10-02 14:07:52 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:07:52 [INFO] Prompt ID: 88bab23b-c957-49d7-ac90-243caac6bb01
+2025-10-02 14:07:52 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:07:52 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:07:52 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:07:52 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:07:53 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:07:53 [INFO] Querying without using training data.
+2025-10-02 14:07:53 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:07:53 [INFO] Querying without using training docs.
+2025-10-02 14:07:53 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+John,30,IT,50000
+Bob,25,Finance,55000
+Alice,28,HR,60000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ List employees older than 25.
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:07:53 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:07:54 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-10-02 14:07:54 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PAI-4cc2****************************721d. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-10-02 14:36:14 [INFO] Question: Who has the highest salary?
+2025-10-02 14:36:14 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:36:14 [INFO] Prompt ID: 80080071-22af-43d7-8317-c15f7398dd1b
+2025-10-02 14:36:14 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:36:14 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:36:14 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:36:14 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:36:16 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:36:16 [INFO] Querying without using training data.
+2025-10-02 14:36:17 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:36:17 [INFO] Querying without using training docs.
+2025-10-02 14:36:17 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,30,Finance,58000
+Bob,22,Marketing,55000
+John,25,HR,50000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ Who has the highest salary?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:36:17 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:36:26 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-02 14:36:26 [INFO] Prompt used:
+            <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,30,Finance,58000
+Bob,22,Marketing,55000
+John,25,HR,50000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ Who has the highest salary?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+            
+2025-10-02 14:36:26 [INFO] Code generated:
+            ```
+            # TODO: import the required dependencies
+import pandas as pd
+
+# Assuming dfs is already defined as a list of DataFrames
+# For this example, we will use the first DataFrame in the list
+df = dfs[0]
+
+# Find the row with the highest salary
+highest_salary_row = df.loc[df['Salary'].idxmax()]
+
+# Extract the name and salary
+highest_salary_name = highest_salary_row['Name']
+highest_salary = highest_salary_row['Salary']
+
+# Declare result var: 
+result = {
+    "type": "string",
+    "value": f"The highest salary is {highest_salary} and it belongs to {highest_salary_name}."
+}
+
+# Print the result (optional)
+print(result)
+            ```
+            
+2025-10-02 14:36:26 [INFO] Executing Step 4: CachePopulation
+2025-10-02 14:36:26 [INFO] Executing Step 5: CodeCleaning
+2025-10-02 14:36:26 [INFO] 
+Code running:
+```
+df = dfs[0]
+highest_salary_row = df.loc[df['Salary'].idxmax()]
+highest_salary_name = highest_salary_row['Name']
+highest_salary = highest_salary_row['Salary']
+result = {'type': 'string', 'value': f'The highest salary is {highest_salary} and it belongs to {highest_salary_name}.'}
+print(result)
+        ```
+2025-10-02 14:36:26 [INFO] Executing Step 6: CodeExecution
+2025-10-02 14:36:26 [INFO] Executing Step 7: ResultValidation
+2025-10-02 14:36:26 [INFO] Answer: {'type': 'string', 'value': 'The highest salary is 60000 and it belongs to Mary.'}
+2025-10-02 14:36:26 [INFO] Executing Step 8: ResultParsing
+2025-10-02 14:36:26 [INFO] Question: What is the average age of employees?
+2025-10-02 14:36:26 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:36:26 [INFO] Prompt ID: 87912334-74c5-46f5-aa09-af5410175839
+2025-10-02 14:36:26 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:36:26 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:36:26 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:36:26 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:36:27 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:36:27 [INFO] Querying without using training data.
+2025-10-02 14:36:28 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:36:28 [INFO] Querying without using training docs.
+2025-10-02 14:36:28 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,30,Finance,58000
+Bob,22,Marketing,55000
+John,25,HR,50000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ What is the average age of employees?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:36:28 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:36:34 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-02 14:36:34 [INFO] Prompt used:
+            <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,30,Finance,58000
+Bob,22,Marketing,55000
+John,25,HR,50000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ What is the average age of employees?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+            
+2025-10-02 14:36:34 [INFO] Code generated:
+            ```
+            # TODO: import the required dependencies
+import pandas as pd
+
+# Sample data
+data = {
+    "Name": ["Mary", "Bob", "John"],
+    "Age": [30, 22, 25],
+    "Department": ["Finance", "Marketing", "HR"],
+    "Salary": [58000, 55000, 50000]
+}
+
+# Create DataFrame
+dfs = [pd.DataFrame(data)]
+
+# Calculate the average age of employees
+average_age = dfs[0]['Age'].mean()
+
+# Declare result var
+result = {
+    "type": "number",
+    "value": average_age
+}
+            ```
+            
+2025-10-02 14:36:34 [INFO] Executing Step 4: CachePopulation
+2025-10-02 14:36:34 [INFO] Executing Step 5: CodeCleaning
+2025-10-02 14:36:34 [INFO] 
+Code running:
+```
+data = {'Name': ['Mary', 'Bob', 'John'], 'Age': [30, 22, 25], 'Department': ['Finance', 'Marketing', 'HR'], 'Salary': [58000, 55000, 50000]}
+average_age = dfs[0]['Age'].mean()
+result = {'type': 'number', 'value': average_age}
+        ```
+2025-10-02 14:36:34 [INFO] Executing Step 6: CodeExecution
+2025-10-02 14:36:34 [INFO] Executing Step 7: ResultValidation
+2025-10-02 14:36:34 [INFO] Answer: {'type': 'number', 'value': 26.25}
+2025-10-02 14:36:34 [INFO] Executing Step 8: ResultParsing
+2025-10-02 14:36:35 [INFO] Question: List employees older than 25.
+2025-10-02 14:36:35 [INFO] Running PandasAI with openai LLM...
+2025-10-02 14:36:35 [INFO] Prompt ID: a08cea03-b830-4577-8c2c-e8def283f3a7
+2025-10-02 14:36:35 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 14:36:35 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 14:36:35 [INFO] Executing Step 1: CacheLookup
+2025-10-02 14:36:35 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 14:36:36 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:36:36 [INFO] Querying without using training data.
+2025-10-02 14:36:36 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 14:36:36 [INFO] Querying without using training docs.
+2025-10-02 14:36:36 [INFO] Using prompt: <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,30,Finance,58000
+Bob,22,Marketing,55000
+John,25,HR,50000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ List employees older than 25.
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 14:36:36 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 14:36:43 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-02 14:36:43 [INFO] Prompt used:
+            <dataframe>
+dfs[0]:4x4
+Name,Age,Department,Salary
+Mary,30,Finance,58000
+Bob,22,Marketing,55000
+John,25,HR,50000
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ List employees older than 25.
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+            
+2025-10-02 14:36:43 [INFO] Code generated:
+            ```
+            # TODO: import the required dependencies
+import pandas as pd
+
+# Sample data
+data = {
+    "Name": ["Mary", "Bob", "John"],
+    "Age": [30, 22, 25],
+    "Department": ["Finance", "Marketing", "HR"],
+    "Salary": [58000, 55000, 50000]
+}
+
+# Create DataFrame
+df = pd.DataFrame(data)
+
+# Filter employees older than 25
+employees_older_than_25 = df[df['Age'] > 25]
+
+# Declare result var
+result = {
+    "type": "dataframe",
+    "value": employees_older_than_25
+}
+            ```
+            
+2025-10-02 14:36:43 [INFO] Executing Step 4: CachePopulation
+2025-10-02 14:36:43 [INFO] Executing Step 5: CodeCleaning
+2025-10-02 14:36:43 [INFO] 
+Code running:
+```
+data = {'Name': ['Mary', 'Bob', 'John'], 'Age': [30, 22, 25], 'Department': ['Finance', 'Marketing', 'HR'], 'Salary': [58000, 55000, 50000]}
+df = dfs[0]
+employees_older_than_25 = df[df['Age'] > 25]
+result = {'type': 'dataframe', 'value': employees_older_than_25}
+        ```
+2025-10-02 14:36:43 [INFO] Executing Step 6: CodeExecution
+2025-10-02 14:36:43 [INFO] Executing Step 7: ResultValidation
+2025-10-02 14:36:43 [INFO] Answer: {'type': 'dataframe', 'value':    Name  Age Department  Salary
+1  Mary   30    Finance   60000
+3   Bob   28  Marketing   58000}
+2025-10-02 14:36:43 [INFO] Executing Step 8: ResultParsing
+2025-10-02 21:10:58 [INFO] Question: How many passengers survived?
+2025-10-02 21:10:58 [INFO] Running PandasAI with openai LLM...
+2025-10-02 21:10:58 [INFO] Prompt ID: bf3b705b-a02f-464b-aded-2b2cbf202b74
+2025-10-02 21:10:58 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 21:10:58 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 21:10:58 [INFO] Executing Step 1: CacheLookup
+2025-10-02 21:10:58 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 21:11:01 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:01 [INFO] Querying without using training data.
+2025-10-02 21:11:01 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:01 [INFO] Querying without using training docs.
+2025-10-02 21:11:01 [INFO] Using prompt: <dataframe>
+dfs[0]:891x12
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+366,0,2,"Mitkoff, Mr. Mito",male,29.0,3,1,PC 17608,6.975,D45,S
+33,1,1,"Otter, Mr. Richard",female,,4,5,113806,27.7208,B71,
+754,0,3,"Gustafsson, Mr. Karl Gideon",female,6.0,1,0,PP 4348,30.0,,Q
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ How many passengers survived?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 21:11:01 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 21:11:02 [INFO] Retrying request to /chat/completions in 0.465777 seconds
+2025-10-02 21:11:04 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:04 [INFO] Retrying request to /chat/completions in 0.939893 seconds
+2025-10-02 21:11:05 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:05 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-02 21:11:06 [INFO] Question: What was the average age of survivors?
+2025-10-02 21:11:06 [INFO] Running PandasAI with openai LLM...
+2025-10-02 21:11:06 [INFO] Prompt ID: 8827acdc-849c-403d-b268-615f3faa5c22
+2025-10-02 21:11:06 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 21:11:06 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 21:11:06 [INFO] Executing Step 1: CacheLookup
+2025-10-02 21:11:06 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 21:11:06 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:06 [INFO] Querying without using training data.
+2025-10-02 21:11:07 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:07 [INFO] Querying without using training docs.
+2025-10-02 21:11:07 [INFO] Using prompt: <dataframe>
+dfs[0]:891x12
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+366,0,2,"Mitkoff, Mr. Mito",male,29.0,3,1,PC 17608,6.975,D45,S
+33,1,1,"Otter, Mr. Richard",female,,4,5,113806,27.7208,B71,
+754,0,3,"Gustafsson, Mr. Karl Gideon",female,6.0,1,0,PP 4348,30.0,,Q
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ What was the average age of survivors?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 21:11:07 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 21:11:07 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:07 [INFO] Retrying request to /chat/completions in 0.391083 seconds
+2025-10-02 21:11:08 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:08 [INFO] Retrying request to /chat/completions in 0.856459 seconds
+2025-10-02 21:11:09 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:09 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-02 21:11:10 [INFO] Question: Show me survival rate by Pclass.
+2025-10-02 21:11:10 [INFO] Running PandasAI with openai LLM...
+2025-10-02 21:11:10 [INFO] Prompt ID: 1fbd1839-942f-4b9d-a3ff-b78d7c5c563e
+2025-10-02 21:11:10 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 21:11:10 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 21:11:10 [INFO] Executing Step 1: CacheLookup
+2025-10-02 21:11:10 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 21:11:10 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:10 [INFO] Querying without using training data.
+2025-10-02 21:11:11 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:11 [INFO] Querying without using training docs.
+2025-10-02 21:11:11 [INFO] Using prompt: <dataframe>
+dfs[0]:891x12
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+366,0,2,"Mitkoff, Mr. Mito",male,29.0,3,1,PC 17608,6.975,D45,S
+33,1,1,"Otter, Mr. Richard",female,,4,5,113806,27.7208,B71,
+754,0,3,"Gustafsson, Mr. Karl Gideon",female,6.0,1,0,PP 4348,30.0,,Q
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ Show me survival rate by Pclass.
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 21:11:11 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 21:11:11 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:11 [INFO] Retrying request to /chat/completions in 0.442620 seconds
+2025-10-02 21:11:12 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:12 [INFO] Retrying request to /chat/completions in 0.907438 seconds
+2025-10-02 21:11:13 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:13 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-02 21:11:14 [INFO] Question: Plot a bar chart of survival count by Sex.
+2025-10-02 21:11:14 [INFO] Running PandasAI with openai LLM...
+2025-10-02 21:11:14 [INFO] Prompt ID: 62b2e219-bd0b-42cf-9544-47135a4cf392
+2025-10-02 21:11:14 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 21:11:14 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 21:11:14 [INFO] Executing Step 1: CacheLookup
+2025-10-02 21:11:14 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 21:11:15 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:15 [INFO] Querying without using training data.
+2025-10-02 21:11:15 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:15 [INFO] Querying without using training docs.
+2025-10-02 21:11:15 [INFO] Using prompt: <dataframe>
+dfs[0]:891x12
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+366,0,2,"Mitkoff, Mr. Mito",male,29.0,3,1,PC 17608,6.975,D45,S
+33,1,1,"Otter, Mr. Richard",female,,4,5,113806,27.7208,B71,
+754,0,3,"Gustafsson, Mr. Karl Gideon",female,6.0,1,0,PP 4348,30.0,,Q
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ Plot a bar chart of survival count by Sex.
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 21:11:15 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 21:11:15 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:15 [INFO] Retrying request to /chat/completions in 0.400250 seconds
+2025-10-02 21:11:16 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:16 [INFO] Retrying request to /chat/completions in 0.922342 seconds
+2025-10-02 21:11:18 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:18 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-10-02 21:11:19 [INFO] Question: Who was the oldest passenger on board?
+2025-10-02 21:11:19 [INFO] Running PandasAI with openai LLM...
+2025-10-02 21:11:19 [INFO] Prompt ID: 831fbdf6-d24d-48a8-980d-3c2918ea335d
+2025-10-02 21:11:19 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-02 21:11:19 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-02 21:11:19 [INFO] Executing Step 1: CacheLookup
+2025-10-02 21:11:19 [INFO] Executing Step 2: PromptGeneration
+2025-10-02 21:11:19 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:19 [INFO] Querying without using training data.
+2025-10-02 21:11:20 [ERROR] Request failed: Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\projects\venv310\lib\site-packages\pandasai\helpers\request.py", line 69, in make_request
+    data = response.json()
+  File "C:\Users\USER\projects\venv310\lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+2025-10-02 21:11:20 [INFO] Querying without using training docs.
+2025-10-02 21:11:20 [INFO] Using prompt: <dataframe>
+dfs[0]:891x12
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+366,0,2,"Mitkoff, Mr. Mito",male,29.0,3,1,PC 17608,6.975,D45,S
+33,1,1,"Otter, Mr. Richard",female,,4,5,113806,27.7208,B71,
+754,0,3,"Gustafsson, Mr. Karl Gideon",female,6.0,1,0,PP 4348,30.0,,Q
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+
+
+
+
+### QUERY
+ Who was the oldest passenger on board?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-02 21:11:20 [INFO] Executing Step 3: CodeGenerator
+2025-10-02 21:11:20 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:20 [INFO] Retrying request to /chat/completions in 0.464136 seconds
+2025-10-02 21:11:21 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:21 [INFO] Retrying request to /chat/completions in 0.896996 seconds
+2025-10-02 21:11:22 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-10-02 21:11:22 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
